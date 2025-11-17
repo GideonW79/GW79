@@ -1,0 +1,5 @@
+{
+  "name": "LinguaQuiz: Translate & Learn",
+  "description": "An interactive translation app that helps you learn new vocabulary. Translate any word, then test your knowledge with a fill-in-the-blank sentence exercise powered by Gemini.",
+  "requestFramePermissions": []
+}
